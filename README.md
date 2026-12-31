@@ -44,13 +44,15 @@ To remove it, go to Windows Settings, then Apps, then FPR CTC, then Uninstall. Y
 - `FPR-CTC-Setup-1.0.1.exe` SHA-256: `7282ed11e673cd75f66ec586016a7e975daddfe0268214da1ac2c2e71804e6f9`
 - `FPR-CTC-1.0.1-portable.exe` SHA-256: `b819c75e2bad07d77ac1ca6ec9abba40dcc332769dd557e64f19585749f8bae8`
 
-## Coming next
+## Roadmap
 
-The next update brings **signal and block logic**. It will arrive as an update to all three FPR programs: FPR CTC, the [FPR CTC APP](https://github.com/rayronvr/FPR-CTC-APP), and [FPR Bridge](https://github.com/rayronvr/FPR-Bridge).
+FPR is still in active development, and parts of it are still being built. This roadmap covers all three FPR programs: FPR CTC, the [FPR CTC APP](https://github.com/rayronvr/FPR-CTC-APP), and [FPR Bridge](https://github.com/rayronvr/FPR-Bridge).
 
-## Future
+### Up next
 
-FPR is still in active development, and parts of it are still being built. Planned future add-ons:
+- **Signal logic and block detection**, coming as an update to all three programs
+
+### Future
 
 - **Multiple camera detection**
 - **IR (infrared) camera detection**
