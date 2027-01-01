@@ -61,6 +61,10 @@ FPR Bridge is the recommended way to connect FPR CTC to your command station. If
 
 FPR is still in active development, and parts of it are still being built. This roadmap covers all three FPR programs: FPR CTC, the [FPR CTC APP](https://github.com/rayronvr/FPR-CTC-APP), and [FPR Bridge](https://github.com/rayronvr/FPR-Bridge).
 
+### In progress
+
+- **Video layout input**
+
 ### Up next
 
 - **Signal logic and block detection**, coming as an update to all three programs
