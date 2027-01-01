@@ -63,7 +63,7 @@ FPR is still in active development, and parts of it are still being built. This 
 
 ### In progress
 
-- **Video layout input**
+- **Video layout import**
 
 ### Up next
 
