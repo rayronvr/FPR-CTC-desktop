@@ -48,7 +48,6 @@ To remove it, go to Windows Settings, then Apps, then FPR CTC, then Uninstall. Y
 
 | Issue | Status |
 | --- | --- |
-| Three-way switches: FPR CTC doesn't pick up the second switch motor. | Fix in progress |
 | Camera setup for train motion detection is buggy. We're working out the kinks in upcoming patches. | Fixes in progress |
 
 ## Connecting with JMRI (alternative to the Bridge)
@@ -68,7 +67,7 @@ FPR is still in active development, and parts of it are still being built. This 
 
 ### Up next
 
-- **Signal logic and block detection**, coming as an update to all three programs
+- **Block detection**, coming as an update to all three programs
 
 ### Future
 
