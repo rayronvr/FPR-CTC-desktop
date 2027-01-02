@@ -26,9 +26,9 @@ Get the latest installer or portable version from the [Releases page](../../rele
 
 ## Install
 
-1. Download `FPR-CTC-Setup-1.0.1.exe` and run it. It installs for your user account, so it doesn't need administrator rights.
+1. Download `FPR-CTC-Setup-1.1.4.3.exe` and run it. It installs for your user account, so it doesn't need administrator rights.
 2. Choose the install folder. Desktop and Start menu shortcuts named **FPR CTC** are created.
-3. Prefer no install? Download `FPR-CTC-1.0.1-portable.exe` and run it directly.
+3. Prefer no install? Download `FPR-CTC-1.1.4.3-portable.exe` and run it directly.
 
 The files aren't code-signed yet, so Windows SmartScreen may say "Windows protected your PC." Click **More info**, then **Run anyway**.
 
@@ -41,8 +41,8 @@ To remove it, go to Windows Settings, then Apps, then FPR CTC, then Uninstall. Y
 
 ## Verify your download
 
-- `FPR-CTC-Setup-1.0.1.exe` SHA-256: `7282ed11e673cd75f66ec586016a7e975daddfe0268214da1ac2c2e71804e6f9`
-- `FPR-CTC-1.0.1-portable.exe` SHA-256: `b819c75e2bad07d77ac1ca6ec9abba40dcc332769dd557e64f19585749f8bae8`
+- `FPR-CTC-Setup-1.1.4.3.exe` SHA-256: `fea1ec64760ad75d051e2bc1bcd77c8d5dfaa131c9f72b0beebe789b175b5113`
+- `FPR-CTC-1.1.4.3-portable.exe` SHA-256: `6082b8991e16a8e2dd941a2caa23eaad60d868ec690cb0d518b96f96f3faca30`
 
 ## Known issues
 
